@@ -1,0 +1,303 @@
+{
+ "note": "Exemples d'affichage. Repères dans le repère 800 x 500 de carte-fond.svg ; maison « Vous » en x 400, y 262. st : new (nouveau), todo (à contacter), done (contacté), quote (devis envoyé), won (gagné), no (perdu). age : 0 aujourd'hui, 1 cette semaine, 2 plus ancien.",
+ "essentiel": [
+  {
+   "type": "Piscine enterrée",
+   "addr": "12 rue des Tilleuls, Meylan",
+   "date": "Aujourd'hui",
+   "age": 0,
+   "surf": "32 m²",
+   "state": "Déposé",
+   "parc": "AB 112",
+   "dist": "6 km",
+   "id": 1,
+   "pin": {
+    "x": 350,
+    "y": 190
+   }
+  },
+  {
+   "type": "Piscine",
+   "addr": "4 chemin des Vignes, Saint-Égrève",
+   "date": "Aujourd'hui",
+   "age": 0,
+   "surf": "28 m²",
+   "state": "Déposé",
+   "parc": "C 48",
+   "dist": "11 km",
+   "id": 2,
+   "pin": {
+    "x": 590,
+    "y": 282
+   }
+  },
+  {
+   "type": "Piscine et pool house",
+   "addr": "Impasse des Lilas, Meylan",
+   "date": "8 déc.",
+   "age": 1,
+   "surf": "45 m²",
+   "state": "Déposé",
+   "parc": "AB 207",
+   "dist": "7 km",
+   "id": 3,
+   "pin": {
+    "x": 296,
+    "y": 226
+   }
+  },
+  {
+   "type": "Piscine",
+   "addr": "9 allée des Érables, Échirolles",
+   "date": "5 déc.",
+   "age": 1,
+   "surf": "40 m²",
+   "state": "Autorisé",
+   "parc": "D 15",
+   "dist": "18 km",
+   "id": 4,
+   "pin": {
+    "x": 206,
+    "y": 378
+   }
+  },
+  {
+   "type": "Piscine hors sol",
+   "addr": "Route des Saules, Saint-Égrève",
+   "date": "21 nov.",
+   "age": 2,
+   "surf": "24 m²",
+   "state": "Autorisé",
+   "parc": "C 302",
+   "dist": "12 km",
+   "id": 5,
+   "pin": {
+    "x": 622,
+    "y": 330
+   }
+  },
+  {
+   "type": "Piscine",
+   "addr": "2 rue du Moulin, Échirolles",
+   "date": "30 oct.",
+   "age": 2,
+   "surf": "36 m²",
+   "state": "Autorisé",
+   "parc": "D 76",
+   "dist": "19 km",
+   "id": 6,
+   "pin": {
+    "x": 160,
+    "y": 332
+   }
+  }
+ ],
+ "pro": [
+  {
+   "type": "Piscine",
+   "addr": "12 rue des Tilleuls, Meylan",
+   "date": "9 déc.",
+   "age": 0,
+   "surf": "32 m²",
+   "state": "Déposé",
+   "st": "new",
+   "parc": "AB 112",
+   "dist": "6 km",
+   "who": "Lucas",
+   "id": 1,
+   "pin": {
+    "x": 350,
+    "y": 190
+   }
+  },
+  {
+   "type": "Extension",
+   "addr": "4 chemin des Vignes, Saint-Égrève",
+   "date": "8 déc.",
+   "age": 1,
+   "surf": "25 m²",
+   "state": "Déposé",
+   "st": "new",
+   "parc": "C 48",
+   "dist": "11 km",
+   "who": "Sarah",
+   "id": 2,
+   "pin": {
+    "x": 590,
+    "y": 282
+   }
+  },
+  {
+   "type": "Maison neuve",
+   "addr": "Impasse des Lilas, Meylan",
+   "date": "5 déc.",
+   "age": 1,
+   "surf": "120 m²",
+   "state": "Autorisé",
+   "st": "todo",
+   "parc": "AB 207",
+   "dist": "7 km",
+   "who": "Lucas",
+   "id": 3,
+   "pin": {
+    "x": 296,
+    "y": 226
+   }
+  },
+  {
+   "type": "Piscine",
+   "addr": "9 allée des Érables, Échirolles",
+   "date": "3 déc.",
+   "age": 2,
+   "surf": "40 m²",
+   "state": "Déposé",
+   "st": "done",
+   "parc": "D 15",
+   "dist": "18 km",
+   "who": "Karim",
+   "id": 4,
+   "pin": {
+    "x": 206,
+    "y": 378
+   }
+  },
+  {
+   "type": "Garage",
+   "addr": "Route des Saules, Saint-Égrève",
+   "date": "28 nov.",
+   "age": 2,
+   "surf": "30 m²",
+   "state": "Autorisé",
+   "st": "quote",
+   "parc": "C 302",
+   "dist": "12 km",
+   "who": "Sarah",
+   "id": 5,
+   "pin": {
+    "x": 622,
+    "y": 330
+   }
+  },
+  {
+   "type": "Extension",
+   "addr": "2 rue du Moulin, Échirolles",
+   "date": "25 nov.",
+   "age": 2,
+   "surf": "18 m²",
+   "state": "Autorisé",
+   "st": "done",
+   "parc": "D 76",
+   "dist": "21 km",
+   "who": "Karim",
+   "id": 6,
+   "pin": {
+    "x": 160,
+    "y": 332
+   }
+  }
+ ],
+ "entreprise": [
+  {
+   "type": "Piscine",
+   "addr": "12 rue des Tilleuls, Meylan",
+   "date": "9 déc.",
+   "age": 0,
+   "surf": "32 m²",
+   "state": "Déposé",
+   "st": "new",
+   "parc": "AB 112",
+   "dist": "6 km",
+   "who": "Lucas",
+   "id": 1,
+   "pin": {
+    "x": 350,
+    "y": 190
+   }
+  },
+  {
+   "type": "Extension",
+   "addr": "4 chemin des Vignes, Saint-Égrève",
+   "date": "8 déc.",
+   "age": 1,
+   "surf": "25 m²",
+   "state": "Déposé",
+   "st": "new",
+   "parc": "C 48",
+   "dist": "11 km",
+   "who": "Sarah",
+   "id": 2,
+   "pin": {
+    "x": 590,
+    "y": 282
+   }
+  },
+  {
+   "type": "Maison neuve",
+   "addr": "Impasse des Lilas, Meylan",
+   "date": "5 déc.",
+   "age": 1,
+   "surf": "120 m²",
+   "state": "Autorisé",
+   "st": "todo",
+   "parc": "AB 207",
+   "dist": "7 km",
+   "who": "Lucas",
+   "id": 3,
+   "pin": {
+    "x": 296,
+    "y": 226
+   }
+  },
+  {
+   "type": "Piscine",
+   "addr": "9 allée des Érables, Échirolles",
+   "date": "3 déc.",
+   "age": 2,
+   "surf": "40 m²",
+   "state": "Déposé",
+   "st": "done",
+   "parc": "D 15",
+   "dist": "18 km",
+   "who": "Karim",
+   "id": 4,
+   "pin": {
+    "x": 206,
+    "y": 378
+   }
+  },
+  {
+   "type": "Garage",
+   "addr": "Route des Saules, Saint-Égrève",
+   "date": "28 nov.",
+   "age": 2,
+   "surf": "30 m²",
+   "state": "Autorisé",
+   "st": "quote",
+   "parc": "C 302",
+   "dist": "12 km",
+   "who": "Sarah",
+   "id": 5,
+   "pin": {
+    "x": 622,
+    "y": 330
+   }
+  },
+  {
+   "type": "Extension",
+   "addr": "2 rue du Moulin, Échirolles",
+   "date": "25 nov.",
+   "age": 2,
+   "surf": "18 m²",
+   "state": "Autorisé",
+   "st": "done",
+   "parc": "D 76",
+   "dist": "21 km",
+   "who": "Karim",
+   "id": 6,
+   "pin": {
+    "x": 160,
+    "y": 332
+   }
+  }
+ ]
+}
